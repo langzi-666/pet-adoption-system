@@ -1,0 +1,15 @@
+com\petadoption\entity\Pet.class
+com\petadoption\mapper\AdminUserMapper.class
+com\petadoption\entity\AdoptionApplication.class
+com\petadoption\mapper\PetMapper.class
+com\petadoption\common\Result.class
+com\petadoption\service\UserService.class
+com\petadoption\entity\User.class
+com\petadoption\controller\AdminController.class
+com\petadoption\controller\AdoptionApplicationController.class
+com\petadoption\entity\AdminUser.class
+com\petadoption\controller\PetController.class
+com\petadoption\mapper\UserMapper.class
+com\petadoption\mapper\AdoptionApplicationMapper.class
+com\petadoption\PetAdoptionApplication.class
+com\petadoption\controller\UserController.class
